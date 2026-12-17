@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="melan-blue">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>拓客 · 客户拜访</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data: blob:; connect-src 'self'; frame-src https://www.amap.com; base-uri 'none'; form-action 'none'"><link rel="stylesheet" href="./style.css"></head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand"><span class="demo-brand-logo" aria-hidden="true">拓</span><div><strong>拓客 · 客户拜访</strong><small class="demo-version">第 15 版演示</small></div></div>
+      <nav id="nav" aria-label="功能导航"></nav>
+      <div class="sidebar-note">离线演示 · 仅使用模拟数据</div>
+    </aside>
+    <main>
+      <header class="topbar"><span id="breadcrumb">工作台</span><details class="topbar-more"><summary>更多</summary><div class="topbar-more-panel"><small>演示 · 模拟数据</small><button type="button" class="quiet" data-action="demoReset">重置演示</button></div></details><label class="theme-control">外观<select id="app-theme" aria-label="切换页面主题"><option value="melan-blue" selected>深蓝</option><option value="green">原版深绿</option><option value="caramel">美拉德焦糖棕</option><option value="sage">暖白灰绿</option><option value="mist-blue">冷白雾蓝</option><option value="steel-blue">云灰钢蓝</option><option value="graphite">纯白石墨灰</option><option value="sakura">樱花粉</option></select></label><div class="identity"><label for="actor">模拟身份</label><select id="actor" aria-label="切换模拟员工"></select></div></header>
+      <div id="tomorrow-todo" class="todo-banner" aria-live="polite" hidden></div>
+      <div id="screen" class="content" aria-busy="true"><div class="card loading">正在加载离线演示…</div></div>
+    </main>
+  </div>
+  <dialog id="dialog"><div id="dialog-body"></div></dialog>
+  <div role="status" id="toast" class="toast" hidden></div>
+<script defer src="./route-planner.js"></script>
+<script defer src="./xiaotuo.js"></script>
+<script defer src="./demo-data.js"></script>
+<script defer src="./map-data.js"></script>
+<script defer src="./features.js"></script>
+<script defer src="./app.js"></script>
+</body>
+</html>
